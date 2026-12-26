@@ -1,0 +1,12 @@
+{
+  "tiers": {
+    "local": {
+      "model": "llamacpp/qwen3.5-9b",
+      "thoughtLevel": "disabled"
+    },
+    "decision": {
+      "model": "llamacpp/nemotron-decision-8b",
+      "thoughtLevel": "enabled"
+    }
+  }
+}

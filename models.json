@@ -1,0 +1,30 @@
+{
+  "defaultPlan": "account:zai-individual-coding-plan",
+  "tiers": {
+    "strong": {
+      "model": "{plan}/GLM-5.4",
+      "thoughtLevel": "high",
+      "comment": "редкие дорогие вызовы: архитектура, сложные решения"
+    },
+    "code": {
+      "model": "{plan}/GLM-5.3-Flash",
+      "thoughtLevel": "low",
+      "comment": "основная работа: код, ревью, тесты, дизайн"
+    },
+    "image": {
+      "model": "{plan}/GLM-Image",
+      "thoughtLevel": "low",
+      "comment": "генерация изображений"
+    },
+    "local": {
+      "model": "llamacpp/qwen3.5-9b",
+      "thoughtLevel": "disabled",
+      "comment": "локальная модель: без затрат облачных токенов"
+    },
+    "decision": {
+      "model": "",
+      "thoughtLevel": "enabled",
+      "comment": "пусто = агенты этого уровня не устанавливаются; модель принятия решений добавляется в models.local.json"
+    }
+  }
+}
