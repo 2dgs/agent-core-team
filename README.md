@@ -133,6 +133,10 @@ bash tests/t_install.sh
 `models.local.json`, проверка локальной модели на живом и недоступном сервере. Песочницы — во
 временной папке, реальный `~/.zcode` не затрагивается. Нужны Git Bash и PowerShell.
 
+Если упала одна случайная проверка, а в выводе есть `fork: Resource temporarily unavailable` или
+`child_copy: read copy failed` — это сбой самого Git Bash под нагрузкой, а не установщика. Повторите
+прогон: стабильный результат — 59 из 59.
+
 ## Связь с agent-core-skills
 
 Скиллы (`project-agent-setup`, `project-agent-workflow`, `ponytail`, `ub-mode`, `skills-sync`) живут
